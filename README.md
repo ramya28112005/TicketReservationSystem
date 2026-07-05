@@ -1,57 +1,82 @@
+# 🚆 Railway Ticket Reservation System
 
-# 📄 🚆 Railway Ticket Reservation System
+A web-based Railway Ticket Reservation System developed using **ASP.NET Web Forms (C#)** and **SQL Server**. The application allows users to register, log in, book train tickets, choose seats, and generate booking confirmations. It also includes an administrative dashboard for managing reservations.
 
-## 📌 Project Description
-
-The **Railway Ticket Reservation System** is a web-based application developed using **ASP.NET Web Forms** and **SQL Server**.
-It allows users to register, log in, book train tickets by selecting source, destination, date, and seats, and generate a ticket confirmation.
-
-The system also includes an **Admin Dashboard** to view all bookings.
+> **Live Demo:** https://ticketreservationramya.somee.com  
+> **Source Code:** https://github.com/ramya28112005/TicketReservationSystem
 
 ---
 
-## 🎯 Features
+## Project Overview
 
-* 👤 User Registration and Login
-* 🔐 Role-based Authentication (User/Admin)
-* 🚆 Train Ticket Booking
-* 🪑 Seat Selection System
-* 🎫 Ticket Confirmation Page
-* 🖨 Print Ticket Option
-* 🧑‍💼 Admin Dashboard (View All Bookings)
-* 🔓 Session-based Login & Logout
+This project was developed to simulate a real-world railway ticket booking system while gaining hands-on experience in ASP.NET Web Forms and SQL Server. It demonstrates user authentication, database integration, session management, and role-based authorization through a complete booking workflow.
 
 ---
 
-## 🛠️ Technologies Used
+## Key Features
 
-* **Frontend:** HTML, CSS
-* **Backend:** ASP.NET (C#)
-* **Database:** SQL Server
-* **IDE:** Visual Studio
+### User Module
+- User Registration
+- Secure Login
+- Train Ticket Booking
+- Source & Destination Selection
+- Travel Date Selection
+- Seat Selection
+- Booking Confirmation
+- Printable Ticket
+- Session-Based Logout
+
+### Admin Module
+- Admin Authentication
+- View All Bookings
+- Manage Reservation Records
 
 ---
 
-## 🧠 Project Flow
+## Technology Stack
+
+| Category | Technologies |
+|----------|--------------|
+| Frontend | HTML5, CSS3 |
+| Backend | ASP.NET Web Forms (C#) |
+| Database | Microsoft SQL Server |
+| Data Access | ADO.NET |
+| IDE | Visual Studio |
+| Authentication | Session Management |
+
+---
+
+## Project Architecture
 
 ```
-Home → Register → Login → Validate
-         ↓
-   User / Admin
-     ↓       ↓
- Booking   Admin Panel
-     ↓
- Confirmation
-     ↓
-   Logout
+User
+ │
+ ▼
+Login / Register
+ │
+ ▼
+Authentication
+ │
+ ├──────────────┐
+ ▼              ▼
+User          Admin
+ │              │
+ ▼              ▼
+Book Ticket  View Bookings
+ │
+ ▼
+Confirmation
+ │
+ ▼
+Logout
 ```
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
-TicketReservationSystem/
+TicketReservationSystem
 │
 ├── Home.aspx
 ├── Register.aspx
@@ -59,77 +84,105 @@ TicketReservationSystem/
 ├── Booking.aspx
 ├── Confirmation.aspx
 ├── Admin.aspx
+├── About.aspx
 ├── Web.config
-└── Database Scripts
+├── App_Data/
+├── Content/
+├── Scripts/
+└── Database/
 ```
 
 ---
 
-## 💾 Database Design
+## Database
 
-### 🔹 Users Table
+### Users
 
-| Column Name | Type     |
-| ----------- | -------- |
-| UserId      | INT (PK) |
-| Username    | VARCHAR  |
-| Password    | VARCHAR  |
-| Role        | VARCHAR  |
+| Field | Type |
+|------|------|
+| UserId | INT (Primary Key) |
+| Username | VARCHAR |
+| Password | VARCHAR |
+| Role | VARCHAR |
 
----
+### Tickets
 
-### 🔹 Tickets Table
-
-| Column Name | Type     |
-| ----------- | -------- |
-| TicketId    | INT (PK) |
-| UserId      | INT      |
-| Source      | VARCHAR  |
-| Destination | VARCHAR  |
-| TravelDate  | DATE     |
-| SeatNo      | VARCHAR  |
+| Field | Type |
+|------|------|
+| TicketId | INT (Primary Key) |
+| UserId | INT |
+| Source | VARCHAR |
+| Destination | VARCHAR |
+| TravelDate | DATE |
+| SeatNo | VARCHAR |
 
 ---
 
-## 🚀 How to Run the Project
+## Getting Started
 
-1. Open project in **Visual Studio**
-2. Ensure SQL Server is running
-3. Create database **TicketDB**
-4. Run SQL scripts for tables
-5. Update connection string in `Web.config`
-6. Press **F5** to run the project
+### Prerequisites
 
----
+- Visual Studio 2022
+- .NET Framework 4.8
+- SQL Server
+- SQL Server Management Studio (SSMS)
 
-## 🔑 Key Concepts Used
+### Installation
 
-* Session Management
-* Database Connectivity (ADO.NET)
-* Role-based Authorization
-* CRUD Operations
-* Event Handling in ASP.NET
+1. Clone the repository
 
----
+```bash
+git clone https://github.com/ramya28112005/TicketReservationSystem.git
+```
 
-## 🚀 Future Enhancements
+2. Open the solution in Visual Studio.
 
-* Online Payment Integration
-* Train Schedule Management
-* Seat Availability Filtering
-* Email/SMS Ticket Confirmation
-* Modern UI Design
+3. Create a SQL Server database named **TicketDB**.
+
+4. Execute the SQL scripts.
+
+5. Update the SQL Server connection string inside **Web.config**.
+
+6. Build and run the application.
 
 ---
 
-## 🧾 Conclusion
+## Screenshots
 
-This project demonstrates a basic yet effective implementation of an online railway ticket booking system. It helps in understanding web development concepts like authentication, database integration, and user interface design.
+Add screenshots of:
+
+- Home Page
+- Registration
+- Login
+- Booking Page
+- Confirmation Page
+- Admin Dashboard
 
 ---
 
-## 👩‍💻 Author
+## Future Enhancements
+
+- Online Payment Integration
+- Email Ticket Confirmation
+- Train Schedule Management
+- Seat Availability Tracking
+- Responsive User Interface
+- QR Code Tickets
+
+---
+
+## Author
 
 **Ramya V**
-B.Sc Computer Science
 
+B.Sc. Computer Science
+
+Aspiring Software Developer | Data Analyst
+
+GitHub: https://github.com/ramya28112005
+
+---
+
+## License
+
+This project is developed for educational and portfolio purposes.
